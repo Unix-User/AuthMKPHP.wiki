@@ -17,9 +17,8 @@ AuthMKPHP é uma aplicação web de código aberto, construída com Laravel e Vu
 
 Se você é novo no AuthMKPHP, recomendamos começar pelas seguintes seções:
 
-1.  **Sobre o AuthMKPHP:** Para entender a proposta e os objetivos do projeto.
-2.  **Instalação e Configuração:** Para colocar o AuthMKPHP em funcionamento no seu ambiente.
-3.  **Guia de Utilização:** Para aprender a usar as funcionalidades básicas da aplicação.
+1.  **Instalação e Configuração:** Para colocar o AuthMKPHP em funcionamento no seu ambiente.
+2.  **Guia de Utilização:** Para aprender a usar as funcionalidades básicas da aplicação.
 
 ## Navegação
 
