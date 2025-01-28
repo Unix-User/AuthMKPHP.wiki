@@ -6,7 +6,7 @@ AuthMKPHP é uma aplicação web de código aberto, construída com Laravel e Vu
 
 **Nesta Wiki você encontrará informações sobre:**
 
-*   **Instalação e Configuração:**  Passo-a-passo detalhado para configurar o AuthMKPHP em ambientes de desenvolvimento e produção.
+*   [**Instalação e Configuração:**](https://github.com/Unix-User/AuthMKPHP#installation-and-setup)  Passo-a-passo detalhado para configurar o AuthMKPHP em ambientes de desenvolvimento e produção.
 *   **Funcionalidades:** Descrição completa de todas as funcionalidades do AuthMKPHP, incluindo gerenciamento de usuários, dispositivos, integração com a API Mikrotik e mais.
 *   **Guia de Utilização:**  Instruções sobre como usar a interface do AuthMKPHP para realizar tarefas comuns de administração, como criar usuários, gerenciar perfis e monitorar dispositivos.
 *   **Solução de Problemas (Troubleshooting):**  Dicas e soluções para problemas comuns que você pode encontrar ao usar o AuthMKPHP.
